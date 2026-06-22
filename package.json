@@ -1,5 +1,5 @@
 {
-  "name": "01-tareas-cli",
+  "name": "calculator-cli",
   "version": "0.1.0",
   "description": "Calculadora interactiva en terminal con separación de lógica y presentación.",
   "license": "MIT",

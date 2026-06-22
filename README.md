@@ -8,7 +8,7 @@ Proyecto de práctica de **funciones tipadas, rest params y union types**.
 ## Estructura del proyecto
 
 ```
-proyecto4/
+src/
 ├── calculator.ts      ← Lógica pura de operaciones matemáticas
 └── calculator-cli.ts  ← CLI interactivo con readline
 ```
@@ -17,10 +17,8 @@ proyecto4/
 
 ## Cómo ejecutar
 
-Desde la raíz de `04-practica-claude`:
-
 ```bash
-npx ts-node proyectos/proyecto4/calculator-cli.ts
+pnpm start
 ```
 
 ---
